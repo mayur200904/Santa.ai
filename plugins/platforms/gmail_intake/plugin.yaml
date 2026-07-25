@@ -1,0 +1,23 @@
+name: gmail_intake-platform
+label: Gmail Intake
+kind: platform
+version: 0.1.0
+description: >
+  Gmail Pub/Sub push intake adapter for Hermes Agent. Watches one or more
+  Gmail inboxes, processes Gmail history notifications, creates reply drafts,
+  labels handled messages, and notifies reviewers through Gateway/Telegram.
+author: NousResearch
+requires_env:
+  - name: GMAIL_INTAKE_PUBSUB_TOPIC
+    description: "Gmail watch Pub/Sub topic: projects/<project>/topics/<topic>."
+    prompt: "Pub/Sub topic"
+    password: false
+optional_env:
+  - name: GMAIL_INTAKE_PUBLIC_URL
+    description: "Public HTTPS webhook URL used as the Pub/Sub OIDC audience."
+    prompt: "Public webhook URL"
+    password: false
+  - name: GMAIL_INTAKE_PORT
+    description: "Local HTTP port for the Gmail intake webhook. Defaults to 8655."
+    prompt: "Webhook port"
+    password: false
