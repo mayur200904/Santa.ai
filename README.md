@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Santa-Agent" width="100%">
 </p>
 
-<h1 align="center">🎅 Santa-Agent</h1>
+<h1 align="center">🎅 Santa-Inhouse-Agent</h1>
 
 <p align="center">
 An Open-Source Personal AI Operating System
